@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📸 照片墙 - 我的光影记录</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* 仅针对此页面的简单布局样式 */
+        .photo-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .photo-grid img {
+            width: 30%; /* 每个图片占据 30% 宽度 */
+            min-width: 200px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        .photo-grid img:hover {
+            transform: scale(1.05);
+        }
+    .photo-grid1 {            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 20px;
+}
+    </style>
+</head>
+<body>
+<header>
+        <h1>我的光影记录</h1>
+        <nav>
+            <a href="../index.html">主页</a>
+            <a href="travel.html">旅行日记</a>
+            <a href="gallery.html" class="active">照片墙</a>
+            <a href="about.html">关于我</a>
+            <a href="contact.html">联系我</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>精选时刻：用镜头捕捉的美好</h2>
+        <p>生活中的每一个瞬间都值得被记录。这里是我最喜欢的一张照片，记录了宁静、惊喜和色彩。</p>
+
+        <img src="../image/v2-4d94fe20cf4e07994d7991c60a019543_r.jpg" width="800" height="500" alt=""/>
+<div class="photo-grid"></div>
+        
+        <p style="text-align: center; margin-top: 30px;"><a href="../index.html">⬅️ 返回主页</a></p>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 我的个人网站作业 | <a href="../index.html">回到主页</a></p>
+</footer>
+</body>
+</html>
